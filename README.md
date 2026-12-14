@@ -8,6 +8,23 @@ Protótipo funcional de uma plataforma de **carpooling académico** e **shuttle 
 
 ---
 
+## Do protótipo no Figma à aplicação
+
+Antes da implementação, todos os ecrãs foram desenhados num protótipo de alta fidelidade no Figma (35 ecrãs: 29 da app do utilizador e 6 da área do operador), usado para validar os percursos de interação. A aplicação funcional segue esse design.
+
+<p align="center">
+  <img src="docs/figma/u03-inicio.png" width="23%" alt="Início" />
+  <img src="docs/figma/u04-procurar-boleia.png" width="23%" alt="Procurar boleia" />
+  <img src="docs/figma/u06-detalhe-da-viagem.png" width="23%" alt="Detalhe da viagem" />
+  <img src="docs/figma/u17-gerir-pedidos.png" width="23%" alt="Gerir pedidos" />
+</p>
+<p align="center">
+  <img src="docs/figma/o01-operador-viagens-do-shuttle.png" width="94%" alt="Operador: viagens do shuttle" />
+</p>
+
+- [Ver todos os ecrãs do protótipo](docs/figma/README.md)
+- [Abrir o protótipo no Figma](https://www.figma.com/design/4GnjJrLyqjgdzKfuFYhDhE/UrbanMove-%E2%80%93-Prot%C3%B3tipo--Grupo-7-?node-id=0-1)
+
 ## Funcionalidades
 
 **App do utilizador (vista de telemóvel)**
